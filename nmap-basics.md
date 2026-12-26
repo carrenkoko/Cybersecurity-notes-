@@ -7,4 +7,4 @@ Nmap is a tool for scanning networks and finding open ports
 - nmap -p 80,443 192.168.1.1 - scan specific ports
 - nmap -A 192.168.1.1 - aggressive scan with more details
 ## Note
-Only scan networks I own or have permission to test
+I only scan networks that I own or have permission to test
