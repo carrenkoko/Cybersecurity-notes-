@@ -16,3 +16,7 @@
 - Changes data format, not for security
 - Can be easily reversed
 - Example: Base64
+- ## Practicals
+   - Encrypted and decrypted a message using a Caesar cipher
+  - Created a hash of a file and checked if the file changed
+  - Encoded text to Base64 and decoded it back 
