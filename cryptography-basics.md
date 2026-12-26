@@ -20,3 +20,20 @@
    - Encrypted and decrypted a message using a Caesar cipher
   - Created a hash of a file and checked if the file changed
   - Encoded text to Base64 and decoded it back 
+
+
+## screenshots
+
+![Caesar](caesar.png)
+
+![Hashing](hashing.png)
+
+![Base64](base64.png)
+
+![AES](aes.png)
+
+![Hex](hex.png)
+
+![ROT13](rot13.png)
+
+!
